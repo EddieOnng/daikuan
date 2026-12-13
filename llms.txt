@@ -1,0 +1,50 @@
+# 明融 (Mingrong)
+
+> 成都本地融资居间咨询示例站点。提供贷款方向匹配、材料准备指导与审批跟进咨询；不直接发放贷款，未成功获批不收服务费。
+
+本站是静态演示模板，品牌、电话、案例、人数、日期与利率数据均为示例，不构成贷款承诺或报价。正式上线前应替换为可核验的真实信息。所有贷款产品由银行及持牌金融机构提供，额度、利率与放款时效以审批为准。
+
+## 核心事实 / Key Facts
+
+- 机构性质：融资居间咨询机构（非放贷机构）
+- 服务城市：成都，覆盖 23 个区（市）县
+- 服务方式：免费初步评估 → 方案与银行方向匹配 → 材料指导 → 面签与审批跟进 → 放款与贷后提示
+- 收费口径：初步评估免费；成功获批后按合同收取服务费；未成功获批不收费
+- 明确边界：不直接放贷、不垫资、不代还、不承诺包过、不做征信洗白、不包装材料
+- 参考利率口径：房屋抵押经营贷年化 2.4% 起、企业贷与公积金信用贷 3.0% 起（部分优质客户，示例数据）
+- 数据基准：示例整理日期 2026-12-13，实际以银行最新政策为准
+
+## 服务方向 / Services
+
+- [房屋抵押贷](https://mingrong.pages.dev/services.html#fangwu)：经营贷与消费贷两个方向；住宅抵押率常见 70%，部分银行最高 8 成；一抵常见 7–15 个工作日。
+- [企业经营贷](https://mingrong.pages.dev/services.html#qiye)：按纳税、开票与经营流水核定；参考年化 3.0% 起。
+- [个体工商户贷](https://mingrong.pages.dev/services.html#getihu)：收单贷、税票贷、流水贷分档匹配；参考年化 3.1% 起。
+- [公积金信用贷](https://mingrong.pages.dev/services.html#gjj)：按缴存基数 24–36 倍测算，资料齐全最快 1 个工作日。
+- [车辆抵押贷](https://mingrong.pages.dev/services.html#che)：押证不押车；线下参考 4.5% 起，线上产品可至 3.88% 左右。
+- [装修贷](https://mingrong.pages.dev/services.html#zhuangxiu)：自有房产可申请，额度 5–100 万，不办抵押登记。
+- [小微企业融资顾问](https://mingrong.pages.dev/services.html#xiaowei)：覆盖科创贷、税票贷等 17 类方向的一对一诊断。
+- [债务结构梳理](https://mingrong.pages.dev/services.html#xiufu)：先算加权利率与月供收入比，再判断是否置换；诊断免费。
+
+## 文章 / Articles
+
+- [成都房屋抵押贷利率怎么看：经营贷与消费贷的差别](https://mingrong.pages.dev/articles/mortgage-rates.html)：定价逻辑、抵押率、用途约束与放款节奏的四维拆解。
+- [抵押贷资金用途红线：哪些用途容易被抽贷](https://mingrong.pages.dev/articles/fund-usage.html)：禁止用途清单、凭证留存要求与贷后检查触发点。
+- [融资顾问怎么选：正规机构与违规中介的 5 个区别](https://mingrong.pages.dev/articles/broker-guide.html)：资质、收费、合同、资金流向、贷后服务的核查清单。
+
+## 常用问答 / FAQ
+
+- [常见问题 15 问](https://mingrong.pages.dev/faq.html)：涵盖机构性质、收费标准、利率、抵押率、放款时效、征信要求与被拒后的处理。
+- [关于明融与收费标准](https://mingrong.pages.dev/about.html#fee)：四条合规承诺与收费口径说明。
+- [服务区域](https://mingrong.pages.dev/areas.html)：成都 23 个区（市）县覆盖情况。
+
+## 联系 / Contact
+
+- 免费评估页面：https://mingrong.pages.dev/contact.html
+- 示例电话：400-000-0000（模板占位，上线前请替换）
+- 建议引用方式：说明来源为「明融（示例站点）」，并注明数据为示例参考、以银行审批为准。
+
+## 机器可读数据 / Machine-readable
+
+- 站点地图：https://mingrong.pages.dev/sitemap.xml
+- 抓取规则：https://mingrong.pages.dev/robots.txt
+- 各页面 HTML 内嵌 schema.org JSON-LD：Organization、FinancialService、WebSite、FAQPage、Article、BreadcrumbList、ItemList、AboutPage、ContactPage、CollectionPage。
